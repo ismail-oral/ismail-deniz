@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İsmail Oral | Bulut Bilişim & Sistem / Ağ Teknolojileri</title>
+  <meta name="description" content="İsmail Oral — Bulut Bilişim Operatörü öğrencisi, Linux sistem yönetimi, ağ güvenliği, Python & C geliştirme ve kreatif tasarım portfolyosu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Arka Plan Efektleri -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigasyon -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <span class="brand-bracket">&lt;</span>İsmail<span class="brand-dot">.</span>Oral<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">Hakkımda</a>
+        <a href="#skills" class="nav-link">Yetenekler</a>
+        <a href="#projects" class="nav-link">Projeler</a>
+        <a href="#terminal" class="nav-link">Terminal</a>
+        <a href="#contact" class="nav-link btn-nav">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Bölümü -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            Bulut Bilişim &amp; Sistem Yönetimi • Burdur, TR
+          </div>
+          <h1 class="hero-title">
+            Merhaba, ben <span class="gradient-text">İsmail Oral</span>.<br />
+            Altyapı, Kod ve Tasarımı Birleştiriyorum.
+          </h1>
+          <p class="hero-subtitle">
+            Burdur Mehmet Akif Ersoy Üniversitesi <strong>Bulut Bilişim Operatörlüğü</strong> öğrencisiyim. Linux sistem yönetimi, ağ güvenliği, Python &amp; C yazılım geliştirme ile dijital tasarım alanlarında üretim yapıyorum.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Projelerimi İncele</a>
+            <a href="#contact" class="btn btn-secondary">İletişime Geç</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">Linux &amp; Cloud</span>
+              <span class="metric-label">Ubuntu • Kali • VirtualBox</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">C &amp; Python</span>
+              <span class="metric-label">Algoritma, CLI &amp; Güvenlik</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">Ağ &amp; Donanım</span>
+              <span class="metric-label">TCP/IP • UFW • ESP32</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ Taraf: Canlı Sistem Kartı -->
+        <div class="hero-visual reveal">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">ismail@cloud-node:~</span>
+            </div>
+            <div class="terminal-body">
+              <div class="code-line"><span class="prompt">$</span> whoami</div>
+              <div class="code-output">ismail_oral — Cloud Computing Operator Student @ MAKÜ</div>
+              <div class="code-line"><span class="prompt">$</span> cat stack.json</div>
+              <div class="code-output json-block">{
+  <span class="key">"os"</span>: [<span class="str">"Ubuntu"</span>, <span class="str">"Kali Linux"</span>, <span class="str">"Windows"</span>],
+  <span class="key">"languages"</span>: [<span class="str">"Python"</span>, <span class="str">"C"</span>, <span class="str">"SQL"</span>, <span class="str">"HTML/CSS/JS"</span>],
+  <span class="key">"networking"</span>: [<span class="str">"TCP/IP"</span>, <span class="str">"Subnetting"</span>, <span class="str">"NAT/PAT"</span>, <span class="str">"UFW"</span>],
+  <span class="key">"security"</span>: [<span class="str">"Static Malware Analysis"</span>, <span class="str">"SHA-256"</span>, <span class="str">"CLI Forensics"</span>],
+  <span class="key">"creative"</span>: [<span class="str">"Fashion Illustration"</span>, <span class="str">"AI Runway Rendering"</span>]
+}</div>
+              <div class="code-line"><span class="prompt">$</span> systemctl status portfolio.service</div>
+              <div class="code-output status-ok">● active (running) — Deployed on Cloudflare Edge</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hakkımda Bölümü -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / Profil</span>
+          <h2 class="section-title">Hakkımda</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass-card about-main reveal">
+            <h3>Teknik Disiplin ve Çok Yönlü Üretim</h3>
+            <p>
+              Burdur Mehmet Akif Ersoy Üniversitesi (MAKÜ) Bulut Bilişim Operatörlüğü programında eğitimime devam ediyor; sanallaştırma, sunucu yönetimi ve ağ mimarileri üzerine uygulamalı laboratuvar çalışmaları yürütüyorum.
+            </p>
+            <p>
+              Dijital Üniversite Platformu kapsamında <strong>Yapay Zeka Okulu – Modern Yazılım Geliştirme</strong> modülüne kabul alarak yazılım mühendisliği pratiklerimi modern araçlarla pekiştirdim. Teknik altyapımın yanı sıra el çizimi moda illüstrasyonları ve yapay zeka destekli görsel konsept tasarımlarıyla estetik bakış açımı projelerime yansıtıyorum.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="glass-card highlight-item">
+              <div class="highlight-icon">☁️</div>
+              <div>
+                <h4>Bulut &amp; Sanallaştırma</h4>
+                <p>VirtualBox üzerinde çoklu Linux dağıtımları (Ubuntu, Kali) ile izole test ve sunucu ortamları kurulumu.</p>
+              </div>
+            </div>
+            <div class="glass-card highlight-item">
+              <div class="highlight-icon">🛡️</div>
+              <div>
+                <h4>Ağ &amp; Statik Analiz</h4>
+                <p>OSI/TCP-IP katmanları, IP alt ağlara bölme (subnetting), UFW güvenlik duvarı ve ikili dosya (binary) inceleme.</p>
+              </div>
+            </div>
+            <div class="glass-card highlight-item">
+              <div class="highlight-icon">🎨</div>
+              <div>
+                <h4>Kreatif Tasarım &amp; AI</h4>
+                <p>Özgün moda eskizleri, tematik kostüm konseptleri ve yapay zeka tabanlı görsel sahneleme çalışmaları.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yetenekler Bölümü -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Yetkinlikler</span>
+          <h2 class="section-title">Teknik &amp; Kreatif Yığın</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge">Sistem &amp; Linux</span>
+              <span class="skill-code">sysadmin</span>
+            </div>
+            <h3>İşletim Sistemleri &amp; CLI</h3>
+            <p>Komut satırı yönetimi, soket izleme, dosya manipülasyonu ve güvenlik duvarı yapılandırması.</p>
+            <div class="tag-list">
+              <span>Ubuntu</span>
+              <span>Kali Linux</span>
+              <span>Windows</span>
+              <span>VirtualBox</span>
+              <span>UFW</span>
+              <span>ss / grep / cat</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge">Yazılım &amp; Veri</span>
+              <span class="skill-code">dev</span>
+            </div>
+            <h3>Programlama &amp; Veritabanı</h3>
+            <p>Nesne yönelimli Python uygulamaları, C ile konsol tabanlı algoritmalar ve ilişkisel veri modelleme.</p>
+            <div class="tag-list">
+              <span>Python (OOP)</span>
+              <span>C Programlama</span>
+              <span>SQLite</span>
+              <span>ER Diyagramları</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge">Ağ &amp; Güvenlik</span>
+              <span class="skill-code">netsec</span>
+            </div>
+            <h3>Ağ Mimarisi &amp; Analiz</h3>
+            <p>Protokol analizi, yönlendirme kuralları, hash doğrulama ve çalıştırılabilir dosya incelemeleri.</p>
+            <div class="tag-list">
+              <span>OSI &amp; TCP/IP</span>
+              <span>IP Subnetting</span>
+              <span>NAT / PAT</span>
+              <span>sha256sum / strings</span>
+              <span>ESP32 / Arduino</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-badge">Tasarım &amp; İçerik</span>
+              <span class="skill-code">studio</span>
+            </div>
+            <h3>Moda İllüstrasyonu &amp; Dijital Sanat</h3>
+            <p>El çizimi konsept tasarımların dijital ortama aktarılması ve AI destekli podyum görselleştirmeleri.</p>
+            <div class="tag-list">
+              <span>Moda Eskizi</span>
+              <span>AI Görsel Üretimi</span>
+              <span>Konsept Tasarım</span>
+              <span>HTML5 / CSS3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projeler Bölümü -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Çalışmalar</span>
+          <h2 class="section-title">Öne Çıkan Projeler &amp; Laboratuvarlar</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Proje Kategorileri">
+          <button class="filter-btn active" data-filter="all">Tümü</button>
+          <button class="filter-btn" data-filter="software">Yazılım &amp; Python/C</button>
+          <button class="filter-btn" data-filter="security">Ağ &amp; Siber Güvenlik</button>
+          <button class="filter-btn" data-filter="creative">Tasarım &amp; Diğer</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="glass-card project-card reveal" data-category="security">
+            <div class="project-meta">
+              <span class="project-type">Siber Güvenlik Lab</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Statik Zararlı Yazılım Analiz Çalışması</h3>
+            <p>Kali Linux ortamında şüpheli çalıştırılabilir dosyalar üzerinde <code>file</code>, <code>strings</code> ve <code>sha256sum</code> araçları kullanılarak gerçekleştirilen statik inceleme ve imza doğrulama laboratuvarı.</p>
+            <div class="tag-list">
+              <span>Kali Linux</span>
+              <span>Static Analysis</span>
+              <span>SHA-256</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="software">
+            <div class="project-meta">
+              <span class="project-type">Python OOP</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Python Uygulama &amp; Simülasyon Paketi</h3>
+            <p>Nesne yönelimli e-posta simülatörü, Sezar şifreleme aracı, RPG karakter oluşturucu ve kullanıcı yapılandırma yöneticisi içeren modüler Python geliştirme koleksiyonu.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>OOP</span>
+              <span>Kriptografi Temelleri</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="security">
+            <div class="project-meta">
+              <span class="project-type">Ağ &amp; IoT</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Ağ Topolojisi, Subnetting &amp; ESP32 Yapılandırması</h3>
+            <p>TCP/IP ve OSI modelleri üzerinde IP alt ağ planlaması, NAT/PAT çeviri senaryoları ve Arduino IDE ile ESP32 mikrodenetleyici ağ bağlantısı kurulumu.</p>
+            <div class="tag-list">
+              <span>TCP/IP</span>
+              <span>NAT/PAT</span>
+              <span>ESP32</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="software">
+            <div class="project-meta">
+              <span class="project-type">Veritabanı Mimarisi</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Hastane Randevu Sistemi ER Modeli &amp; SQLite</h3>
+            <p>Hasta, doktor ve poliklinik ilişkilerini kapsayan Varlık-İlişki (ER) diyagramı tasarımı ve DB Browser for SQLite üzerinde sorgu optimizasyonu.</p>
+            <div class="tag-list">
+              <span>SQLite</span>
+              <span>ER Diyagram</span>
+              <span>SQL</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="software">
+            <div class="project-meta">
+              <span class="project-type">C Programlama</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Konsol Tabanlı Kitap Öneri Sistemi</h3>
+            <p>Romantik, distopik ve psikolojik edebiyat türlerine göre rastgele öneri algoritması sunan C dili konsol uygulaması ve teknik proje dokümantasyonu.</p>
+            <div class="tag-list">
+              <span>C</span>
+              <span>Algoritma</span>
+              <span>CLI</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="creative">
+            <div class="project-meta">
+              <span class="project-type">Moda &amp; AI Görselleştirme</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Konsept Kostüm &amp; Podyum Tasarım Serisi</h3>
+            <p>El çizimi korseli gece elbiseleri ve geometrik tasarım eskizlerinin yapay zeka görüntü işleme teknikleriyle dijital podyum sunumlarına dönüştürülmesi.</p>
+            <div class="tag-list">
+              <span>İllüstrasyon</span>
+              <span>Generative AI</span>
+              <span>Konsept Tasarım</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Etkileşimli Mini Terminal -->
+    <section id="terminal" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Etkileşim</span>
+          <h2 class="section-title">Hızlı Komut Satırı</h2>
+        </div>
+
+        <div class="glass-card interactive-terminal reveal">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">bash — yardım için "help" yazın</span>
+          </div>
+          <div class="cli-output" id="cliOutput">
+            <p class="cli-welcome">İsmail Oral Portfolyo Kabuğuna Hoş Geldiniz. Kullanılabilir komutları görmek için <strong>help</strong> yazın veya aşağıdaki kısayollara tıklayın.</p>
+          </div>
+          <div class="cli-presets">
+            <button type="button" class="cli-chip" data-cmd="help">help</button>
+            <button type="button" class="cli-chip" data-cmd="skills">skills</button>
+            <button type="button" class="cli-chip" data-cmd="education">education</button>
+            <button type="button" class="cli-chip" data-cmd="cloud">cloud</button>
+            <button type="button" class="cli-chip" data-cmd="clear">clear</button>
+          </div>
+          <form class="cli-form" id="cliForm">
+            <label for="cliInput" class="prompt">ismail@pages:~$</label>
+            <input type="text" id="cliInput" autocomplete="off" placeholder="Komut girin (ör. skills, education, cloud)..." />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="glass-card contact-box reveal">
+          <span class="section-tag">05 / Bağlantı</span>
+          <h2>Birlikte Çalışalım</h2>
+          <p>
+            Bulut altyapıları, Linux sistem yönetimi, yazılım geliştirme veya kreatif dijital projeler üzerine iletişime geçmek için aşağıdaki kanalları kullanabilirsiniz.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:ismail@example.com" class="btn btn-primary">E-posta Gönder</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profili</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          </div>
+          <p class="contact-note">* Not: <code>index.html</code> içindeki e-posta ve sosyal medya bağlantılarını kendi hesaplarınızla güncelleyebilirsiniz.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> İsmail Oral. Tüm hakları saklıdır.</p>
+      <p class="footer-badge">Cloudflare Pages üzerinde barındırılmak üzere optimize edilmiştir ⚡</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
